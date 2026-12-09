@@ -1,0 +1,8 @@
+[package]
+name = "mld-rust"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "A local Rust fundamentals lab: safely sum command-line integers"
+
+[dependencies]
